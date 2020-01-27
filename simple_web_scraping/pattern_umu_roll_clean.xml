@@ -1,0 +1,40 @@
+<div class="personContainer" id="aito0001" data-filter-unit="R2VvZ3JhZmk=" data-filter-name="Aina Tollefsen" data-filter-role="" data-filter-position="dW5pdmVyc2l0ZXRzbGVrdG9y">
+  <div class="informationContainer">
+    <div class="informationLeftContainer" style="background-position: center center; background-repeat: no-repeat; float:left;">
+      <div class="imageContainer" style="background-position: center center; background-repeat: no-repeat;">
+        <img src="//www.umu.se/static/images/personMissing.gif"/>
+      </div>
+
+      <div class="vcardContainer">
+        <a class="vcard" href="#" onclick="downloadVcard('56107f972b51e7ce998e6d9ca0cbe9d45b373552','aito0001','3525');" title="Ladda ner personens kontaktinfo i vCard-format">
+          <span>vCard</span>
+        </a>
+      </div>
+    </div>
+    <div class="personInfo">
+      <h3>
+        <!-- <a class="personLink" href="/om-institutionen/personal/?uid=aito0001&guiseId=3525&orgId=56107f972b51e7ce998e6d9ca0cbe9d45b373552&name=Aina%20Tollefsen" title="G&#229; till personens sida"></a> -->
+        <a class="personLink" href="https://www.umu.se/personal/aina-tollefsen" title="G&#229; till personens sida">
+          <span class="personName">Aina Tollefsen</span>,
+          <span class="personTitle">universitetslektor</span>
+          <span></span>
+        </a>
+      </h3>
+      <div class="personGeneralInfo">
+        <p class="roles"></p>
+        <p class="roles">
+          <span>Geografi</span>
+        </p>
+        <p class="phone prefixedLink" title="Klicka f&#246;r att ringa (om din webbl&#228;sare kan det)">
+          <a class="phone listableItem" href="tel:090-786 78 84" title="Klicka f&#246;r att ringa (om din webbl&#228;sare kan det)">
+            <span>090-786 78 84</span>
+          </a>
+        </p>
+        <p class="mail prefixedLink" title="Klicka f&#246;r att skicka ett e-post">
+          <a class="mail linkableItem" href="mailto:aina.tollefsen@umu.se">
+            <span>aina.tollefsen@umu.se</span>
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
