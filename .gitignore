@@ -1,0 +1,19 @@
+# Data-files (this project generates all its data with scripts, and users may download, generate and save their own rds-files)
+*.rds
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Mac-stuff
+.DS_Store
+
+# Session and user data
+.RData
+.Ruserdata
+
+# Other R-stuff
+.Renviron
+
+# Keep a local directory for developement purposes
+local_only/
