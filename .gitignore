@@ -2,18 +2,18 @@
 *.rds
 
 # History files
-.Rhistory
-.Rapp.history
+**/.Rhistory
+**/.Rapp.history
 
 # Mac-stuff
-.DS_Store
+**/.DS_Store
 
 # Session and user data
-.RData
-.Ruserdata
+**/.RData
+**/.Ruserdata
 
 # Other R-stuff
-.Renviron
+**/.Renviron
 
 # Keep a local directory for developement purposes
-local_only/
+**/local_only/
