@@ -1,0 +1,3 @@
+# Ignore data that is not anonumous.
+**/*.ods
+input/scraped_data_raw.csv
