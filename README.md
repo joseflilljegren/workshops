@@ -4,7 +4,18 @@ This repository contains workshops in R. Each workshop contains pedagogical scri
 
 ## Current workshops
 
- - **COVID-19 in R** Exploring epedemiological data of the corona virus in R.
+ - **Brussels 20km** Scraping results from the Brussels running event to produce descriptive statistics
+
  - **Eulerisation:** Step by step function to modify graph towards graph with eulerian cycle.
+
  - **Eurovision Cluster:** Mine Eurovision score boards and make network cluster analysis of voting patterns.
+
+ - **Knight's tour:** Applying itterative rules to find valid solutions to this [classical chess-problem](https://en.wikipedia.org/wiki/Knight%27s_tour)
+
  - **Simple web scraping:** Use R and or Python to scrape data from the web.
+
+ - **Teaching Python:** A loose collection of sample code to explain concepts in Python to beginners and post-beginners. 
+
+   
+
+   
