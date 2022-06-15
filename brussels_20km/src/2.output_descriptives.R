@@ -25,3 +25,31 @@ bxl %>% ggplot(aes(x=time, y=age)) +
 
 summary(lm(time ~ age + sex + country + in_team, data=bxl[bxl$time < 3,]))
 
+
+
+bxl$sex[bxl$sex == 'M'] <- 'Men'
+bxl$sex[bxl$sex == 'F'] <- 'Women'
+
+mean(bxl$time[bxl$sex == 'Women'], na.rm=T)
+mean(bxl$time[bxl$sex == 'Men'], na.rm=T)
+
+p <- 
+ggplot(bxl, aes(x=time, group=sex)) +
+    #geom_histogram(data=subset(bxl, sex == 'M'), alpha=.3, fill="red") +
+    #geom_histogram(data=subset(bxl, sex == 'F'), alpha=.3, fill="green") +
+    #geom_histogram(data=subset(bxl, sex == 'Men'), aes(y = ..density.., fill=sex), color="gray", alpha=.1) +
+    #geom_histogram(data=subset(bxl, sex == 'Women'), aes(y = ..density.., fill=sex), color="gray", alpha=.1) +
+    geom_density(alpha=0.5, aes(fill=sex)) +
+    geom_vline(aes(xintercept=mean(bxl$time[bxl$sex == 'Women'], na.rm=T)),
+                   color="turquoise", linetype="dashed", size=1) +
+    geom_vline(aes(xintercept=mean(bxl$time[bxl$sex == 'Men'], na.rm=T)),
+               color="red", linetype="dashed", size=1) +
+    theme_minimal() + theme(legend.position="bottom") +
+    labs(fill="Sex", y="Density", x="Hours to complete 20k in Brussels",
+         title="Finnishing times of men and women ruding 20k in Brussles 2021",
+         subtitle="Density plot by registred sex of participants")
+class(bxl$sex)
+
+
+ggsave(plot=p, filename="~/20k.pdf", with=12, height=6, device="pdf")
+p

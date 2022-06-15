@@ -12,6 +12,8 @@ This repository contains workshops in R. Each workshop contains pedagogical scri
 
  - **Knight's tour:** Applying itterative rules to find valid solutions to this [classical chess-problem](https://en.wikipedia.org/wiki/Knight%27s_tour)
 
+ - **Montecarlo:** Various explorations of montecarlo concepts in R.
+
  - **Simple web scraping:** Use R and or Python to scrape data from the web.
 
  - **Teaching Python:** A loose collection of sample code to explain concepts in Python to beginners and post-beginners. 
