@@ -16,6 +16,8 @@ This repository contains workshops in R. Each workshop contains pedagogical scri
 
  - **Simple web scraping:** Use R and or Python to scrape data from the web.
 
+ - **Swedish Elections 2022:** Descriptives and basic geographical models for analysing the 2022 election results.
+
  - **Teaching Python:** A loose collection of sample code to explain concepts in Python to beginners and post-beginners. 
 
    
