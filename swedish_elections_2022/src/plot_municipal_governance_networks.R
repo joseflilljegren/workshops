@@ -125,8 +125,8 @@ rule$diff <- rule$contrafactual - rule$muns
         geom_bar(position="dodge", stat="identity", fill=rule$colour) +
         coord_flip() +
         theme_minimal() +
-        labs(title="Contrafactual expected municipals of influence 2018-2022",
-             subtitle="Calculated as difference between actual coalitions and expectations from election results",
+        labs(title="Difference of contrafactual municipal governance based on aggregate electoral support 2018-2022",
+             subtitle="Aggregate electoral support is compared to actual influence in municipalites as bartered by governing coalitions.",
              x="Party", y="Equivilant of ruling majority in 1 municipality")
 )
 

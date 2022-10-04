@@ -1,20 +1,20 @@
 # nJGL 2022-04-01
 #
-# The Birthday Paradox - a montecarlo verification
+# The Birthday Paradox - a Monte Carlo verification
 #
 # The birthday paradox refers to the (often intuitively underestimated) 
 # s-shaped relation between group size and the probability that any two persons
-# of a group shares the same birthday. As group size increases, the likelyhood
+# of a group shares the same birthday. As group size increases, the likelihood
 # that members share the same birthday increases also. In groups larger than
 # only 22 people, it is more likely than not that at least two people share
 # the same birthday.
 #
 # This can be verified using both old-school probabilistic calculations and
 # randomized simulations of groups of different sizes. In this script, a 
-# montecarlo simulation is generated that converges on the probabilistic
-# conclusion as the number of montecarlo iterations increases.
+# Monte Carlo simulation is generated that converges on the probabilistic
+# conclusion as the number of Monte Carlo iterations increases.
 #
-# The reason why the breaking poont in the birthday paradox is unexpectadly
+# The reason why the breaking point in the birthday paradox is unexpectedly
 # low is based in the increased number of pairwise possibilities of a same
 # birthday (which can be any of 365 days of the year) may occur. In any group
 # of [n] people, the number of unique birthday tests is expressed by:
@@ -22,8 +22,8 @@
 #
 # The conditions of the below examples are simplified so that a year always 
 # contains 365 possible birthdays. No kinship, seasonal variations, or other
-# biases is asumed to affect the independence of each persons' birthday or
-# the equal likelihood of any of the 365 days of a year to bepossible birthdays.
+# biases is assumed to affect the independence of each persons' birthday or
+# the equal likelihood of any of the 365 days of a year to be possible birthdays.
 
 # Library requirements
 library(ggplot2)
