@@ -6,6 +6,8 @@ This repository contains workshops in R. Each workshop contains pedagogical scri
 
  - **Brussels 20km** Scraping results from the Brussels running event to produce descriptive statistics
 
+ - **Dreidl:** Simulating Draidle games in R to determine some underlying statistics of this classical Hanukkah game. 
+
  - **Eulerisation:** Step by step function to modify graph towards graph with eulerian cycle.
 
  - **Eurovision Cluster:** Mine Eurovision score boards and make network cluster analysis of voting patterns.
